@@ -24,5 +24,5 @@ export const EMPRESAS: Empresa[] = [
   { nombre: 'La Confianza', rubro: 'Fábrica de pastas', logo: laConfianza, instagram: 'fabricadepastas.laconfianza' },
   { nombre: 'Las Mil Casitas', rubro: 'Grow', logo: lasMilCasitas, instagram: 'lasmilcasitas' },
   { nombre: 'Lo de Buka', rubro: 'Puesto de diarios', logo: loDeBuka, instagram: 'lodebuka' },
-  { nombre: 'Santa', rubro: 'Tattoo', logo: santaTtss, instagram: 'santa.ttss' },
+  { nombre: 'Santa', rubro: 'Diseño creativo', logo: santaTtss, instagram: 'santa.ttss' },
 ];
