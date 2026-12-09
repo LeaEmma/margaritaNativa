@@ -188,7 +188,7 @@ export const EXHIBIDOR = {
   ramos: {
     nombre: 'Ramos',
     detalle: 'Consultá la variedad de ramos.',
-    precio: 8000,
+    precio: 10000,
     desde: true,
   } satisfies Item,
   servicio: 'El servicio se cobra por mes, con reposición de ramos según la demanda de tu negocio.',
