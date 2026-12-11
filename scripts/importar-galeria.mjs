@@ -103,6 +103,14 @@ const ORDEN = {
     'Copia de WhatsApp Video 2026-11-10 at 14.12.29 (1).mp4',
     'Copia de WhatsApp Video 2026-11-10 at 14.12.27.mp4',
   ],
+  'ramos/premium': [
+    'file_0000000061bc820e9f416e169c0f434f.png',
+    'IMG-20261203-WA0047.jpg',
+    'VID-20261203-WA0049(1).mp4',
+    'IMG-20261201-WA0008.jpg',
+    'IMG-20261201-WA0009.jpg',
+    'VID-20261201-WA0003.mp4',
+  ],
 };
 
 /**

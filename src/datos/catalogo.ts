@@ -46,6 +46,8 @@ export interface Item {
   /** Como en Tamano, para un producto de una sola medida. */
   medidas?: string;
   ideal?: string;
+  /** Opcional que se puede sumar, en una línea aparte debajo del detalle. */
+  extra?: string;
   /** Marca chica al lado del nombre: "Autorriego". */
   etiqueta?: string;
   /** Lista dentro de la categoría, con subtítulo: "Rotomoldeadas rústicas". */
@@ -92,9 +94,10 @@ export const RAMOS: Item[] = [
   {
     nombre: 'Premium',
     detalle: 'Ramos únicos diseñados especialmente para vos. Elegís las flores, el estilo y el tamaño.',
-    // En la planilla el precio es "más de 50000": no tiene valor cerrado.
-    precio: 50000,
+    // No tiene valor cerrado: arranca en 60000.
+    precio: 60000,
     desde: true,
+    extra: 'Personalizalo con un calco transfer con la leyenda que quieras.',
   },
 ];
 
