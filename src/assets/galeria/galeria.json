@@ -341,12 +341,12 @@
           "tipo": "foto",
           "archivo": "ramos/premium/file-0000000061bc820e9f416e169c0f434f.jpg",
           "ancho": 1086,
-          "alto": 1253
+          "alto": 1448
         },
         {
           "tipo": "foto",
           "archivo": "ramos/premium/img-20261203-wa0047.jpg",
-          "ancho": 1020,
+          "ancho": 1200,
           "alto": 1600
         },
         {
@@ -360,13 +360,20 @@
           "tipo": "foto",
           "archivo": "ramos/premium/img-20261201-wa0008.jpg",
           "ancho": 900,
-          "alto": 1360
+          "alto": 1600
         },
         {
           "tipo": "foto",
           "archivo": "ramos/premium/img-20261201-wa0009.jpg",
           "ancho": 900,
-          "alto": 1248
+          "alto": 1600
+        },
+        {
+          "tipo": "video",
+          "archivo": "ramos/premium/vid-20261201-wa0003.poster.jpg",
+          "video": "/video/ramos/premium/vid-20261201-wa0003.mp4",
+          "ancho": 464,
+          "alto": 832
         }
       ]
     }
