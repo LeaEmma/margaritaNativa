@@ -335,6 +335,39 @@
           "ancho": 1200,
           "alto": 1600
         }
+      ],
+      "premium": [
+        {
+          "tipo": "foto",
+          "archivo": "ramos/premium/file-0000000061bc820e9f416e169c0f434f.jpg",
+          "ancho": 1086,
+          "alto": 1253
+        },
+        {
+          "tipo": "foto",
+          "archivo": "ramos/premium/img-20261203-wa0047.jpg",
+          "ancho": 1020,
+          "alto": 1600
+        },
+        {
+          "tipo": "video",
+          "archivo": "ramos/premium/vid-20261203-wa0049-1.poster.jpg",
+          "video": "/video/ramos/premium/vid-20261203-wa0049-1.mp4",
+          "ancho": 576,
+          "alto": 768
+        },
+        {
+          "tipo": "foto",
+          "archivo": "ramos/premium/img-20261201-wa0008.jpg",
+          "ancho": 900,
+          "alto": 1360
+        },
+        {
+          "tipo": "foto",
+          "archivo": "ramos/premium/img-20261201-wa0009.jpg",
+          "ancho": 900,
+          "alto": 1248
+        }
       ]
     }
   }

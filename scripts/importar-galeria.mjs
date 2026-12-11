@@ -86,6 +86,7 @@ const OMITIR = new Set([
   'Screenshot_20260922_224146_Instagram.jpg', // historia oscura con texto encima
   'Screenshot_20260922_224115_Instagram.jpg', // historia de una clienta: se ven su avatar y su usuario
   'file_000000008464820ea1c74681257917db.png', // flyer del exhibidor
+  'VID-20261201-WA0003.mp4', // Premium: se leen los nombres de las clientas en el papel de varios ramos
 ]);
 
 /**
@@ -102,6 +103,13 @@ const ORDEN = {
     'Copia de IMG_1662.MOV',
     'Copia de WhatsApp Video 2026-11-10 at 14.12.29 (1).mp4',
     'Copia de WhatsApp Video 2026-11-10 at 14.12.27.mp4',
+  ],
+  'ramos/premium': [
+    'file_0000000061bc820e9f416e169c0f434f.png',
+    'IMG-20261203-WA0047.jpg',
+    'VID-20261203-WA0049(1).mp4',
+    'IMG-20261201-WA0008.jpg',
+    'IMG-20261201-WA0009.jpg',
   ],
 };
 
@@ -120,7 +128,14 @@ const RETOCADAS = new Set([
  * sacar lo que no es la foto (las barras de una captura, por ejemplo):
  * `'archivo.jpg': { x0: 0, y0: 0.1, x1: 1, y1: 0.9 }`.
  */
-const RECORTE = {};
+const RECORTE = {
+  // Premium: fuera el nombre de la clienta impreso en el papel.
+  'IMG-20261201-WA0008.jpg': { x0: 0, y0: 0.15, x1: 1, y1: 1 },
+  'IMG-20261201-WA0009.jpg': { x0: 0, y0: 0.22, x1: 1, y1: 1 },
+  // Premium: fuera los tatuajes del brazo (en WA0047, el grande: más a la derecha se corta "Felicidades").
+  'IMG-20261203-WA0047.jpg': { x0: 0.15, y0: 0, x1: 1, y1: 1 },
+  'file_0000000061bc820e9f416e169c0f434f.png': { x0: 0, y0: 0, x1: 1, y1: 0.865 },
+};
 
 const esImagen = (f) => /\.(jpe?g|png|webp|heic)$/i.test(f);
 const esHeic = (f) => /\.heic$/i.test(f);

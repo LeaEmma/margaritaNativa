@@ -92,8 +92,8 @@ export const RAMOS: Item[] = [
   {
     nombre: 'Premium',
     detalle: 'Ramos únicos diseñados especialmente para vos. Elegís las flores, el estilo y el tamaño.',
-    // En la planilla el precio es "más de 50000": no tiene valor cerrado.
-    precio: 50000,
+    // No tiene valor cerrado: arranca en 60000.
+    precio: 60000,
     desde: true,
   },
 ];
