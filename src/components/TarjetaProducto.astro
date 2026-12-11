@@ -131,6 +131,8 @@ const chip =
 
     {item.detalle && <p class="mt-1 text-sm leading-snug text-oliva">{item.detalle}</p>}
 
+    {item.extra && <p class="mt-1.5 text-sm leading-snug text-borravino"><span aria-hidden="true">✦ </span>{item.extra}</p>}
+
     {/* Medidas y planta sugerida (macetas): siguen a la variante elegida. */}
     {
       (elegidoInfo.medidas || elegidoInfo.ideal) && (

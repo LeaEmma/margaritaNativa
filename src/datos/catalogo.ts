@@ -46,6 +46,8 @@ export interface Item {
   /** Como en Tamano, para un producto de una sola medida. */
   medidas?: string;
   ideal?: string;
+  /** Opcional que se puede sumar, en una línea aparte debajo del detalle. */
+  extra?: string;
   /** Marca chica al lado del nombre: "Autorriego". */
   etiqueta?: string;
   /** Lista dentro de la categoría, con subtítulo: "Rotomoldeadas rústicas". */
@@ -95,6 +97,7 @@ export const RAMOS: Item[] = [
     // No tiene valor cerrado: arranca en 60000.
     precio: 60000,
     desde: true,
+    extra: 'Personalizalo con un calco transfer con la leyenda que quieras.',
   },
 ];
 
