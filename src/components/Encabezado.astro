@@ -37,14 +37,14 @@ const hayPedido = Boolean(SITIO.whatsapp);
     <a
       href="/"
       aria-label="Margarita Nativa — inicio"
-      class="block lg:mr-8"
+      class="block lg:mr-5 xl:mr-8"
     >
       <Image src={sello} alt="" width={96} height={96} class="h-10 w-10" loading="eager" />
     </a>
     </div>
 
     <nav class="hidden lg:block" aria-label="Principal">
-      <ul class="flex items-center gap-8">
+      <ul class="flex items-center gap-5 xl:gap-7">
         {
           NAVEGACION.map((enlace) => (
             <li>
@@ -52,7 +52,7 @@ const hayPedido = Boolean(SITIO.whatsapp);
                 href={enlace.href}
                 aria-current={esActiva(enlace) ? 'page' : undefined}
                 class:list={[
-                  'versalitas block py-4 whitespace-nowrap transition-colors',
+                  'versalitas block py-4 whitespace-nowrap transition-colors lg:tracking-[0.16em] xl:tracking-[0.24em]',
                   esActiva(enlace)
                     ? 'text-borravino underline underline-offset-4'
                     : 'text-oliva hover:text-borravino',
@@ -78,7 +78,7 @@ const hayPedido = Boolean(SITIO.whatsapp);
         <button
           type="button"
           data-abrir-carrito
-          class="versalitas -mr-2 flex items-center gap-1.5 px-2 py-4 text-oliva transition-colors hover:text-borravino lg:mr-0 lg:ml-8 lg:px-0"
+          class="versalitas -mr-2 flex items-center gap-1.5 px-2 py-4 text-oliva transition-colors hover:text-borravino lg:mr-0 lg:ml-5 lg:px-0 xl:ml-8"
         >
           <Icono nombre="bolsa" class="h-5 w-5" />
           <span class="sr-only">Abrir tu pedido</span>
