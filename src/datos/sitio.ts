@@ -48,5 +48,6 @@ export const NAVEGACION = [
   { texto: 'Tus fechas', href: '/recordatorios', pagina: '/recordatorios' },
   { texto: 'Cuidados', href: '/cuidados', pagina: '/cuidados' },
   { texto: 'Eventos', href: '/#eventos' },
+  { texto: 'Paisajismo', href: '/#paisajismo' },
   { texto: 'Contacto', href: '/#contacto' },
 ] as const;
